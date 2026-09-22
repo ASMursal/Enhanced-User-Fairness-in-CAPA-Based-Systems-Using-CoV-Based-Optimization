@@ -102,9 +102,10 @@ The PNG figures are exported at 300 dpi. The MAT files contain the averaged nume
 
 ## Reproducibility and Runtime
 
-- `Fig2.m` and `Fig3.m` use a fixed seed, `rng(111,'twister')`, and generate the user locations before the parallel loops.
-- The same user locations are reused across SR, GMR, and SMR at each operating point, providing a common-random-number comparison.
-- The full 500-realization experiments are computationally intensive because every algorithm constructs a CAPA correlation matrix using two-dimensional Gauss-Legendre quadrature.
+- Each execution generates independent random user locations.
+- Reported results are averaged over 500 Monte Carlo realizations.
+- Numerical values may vary slightly between runs, while the overall performance trends should remain consistent.
+- The same generated locations are used across SR, GMR, and SMR within each realization to ensure a fair comparison.
 - For a quick functional test, temporarily reduce `numRealizations` near the beginning of each figure script, for example:
 
 ```matlab
