@@ -20,7 +20,6 @@ P_T = 0.1; % The transmit power 100mA^2
 sigma = 5.6e-3; % The noise power 5.6 * 10^-3 V^2/m^2
 alpha_k = 1/K * ones(K,1);
 M = 20; % The number of samples of the Gauss-Legendre quadrature
-Realizations_num = 200;
 epsilon = 1e-5;
 
 %% Generate locations for 4 different users
@@ -42,9 +41,9 @@ SMR_min = min(SMR_R)
 SMR_Convergence_time = toc
 
 tic
-[SMR_W, SMR_A_bar, SMR_B_bar, SMR_rho, SMR_R] = BCD_CoV_GMR(r, K, sigma_k, P_T, Lx, Ly, M, uk, uy, eta, lambda, epsilon);
-GMR_sum = sum(SMR_R)
-GMR_min = min(SMR_R)
+[GMR_W, GMR_A_bar, GMR_B_bar, GMR_rho, GMR_R] = BCD_CoV_GMR(r, K, sigma_k, P_T, Lx, Ly, M, uk, uy, eta, lambda, epsilon);
+GMR_sum = sum(GMR_R)
+GMR_min = min(GMR_R)
 GMR_Convergence_time = toc
 
 
