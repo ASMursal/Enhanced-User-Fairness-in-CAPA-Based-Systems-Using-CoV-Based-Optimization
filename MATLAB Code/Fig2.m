@@ -168,7 +168,17 @@ legend(axisSum, sumBars, methodNames, ...
     'FontSize', fontSize, ...
     'Box', 'on');
 
-exportgraphics(figureHandle, 'Figure_2.png', 'Resolution', 300);
+scriptDirectory = fileparts(mfilename('fullpath'));
+repositoryDirectory = fileparts(scriptDirectory);
+figuresDirectory = fullfile(repositoryDirectory, 'figures');
+
+if ~exist(figuresDirectory, 'dir')
+    mkdir(figuresDirectory);
+end
+
+exportgraphics(figureHandle, ...
+    fullfile(figuresDirectory, 'Figure_2.png'), ...
+    'Resolution', 300);
 save('Figure_2_results.mat', ...
     'numUsers', 'minimumRate', 'sumRate', 'numRealizations');
 

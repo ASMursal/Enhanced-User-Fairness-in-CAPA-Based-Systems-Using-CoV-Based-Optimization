@@ -230,7 +230,17 @@ legend(axisAperture, apertureLines, legendLabels, ...
 
 hold(axisAperture, 'off');
 
-exportgraphics(figureHandle, 'Figure_3.png', 'Resolution', 300);
+scriptDirectory = fileparts(mfilename('fullpath'));
+repositoryDirectory = fileparts(scriptDirectory);
+figuresDirectory = fullfile(repositoryDirectory, 'figures');
+
+if ~exist(figuresDirectory, 'dir')
+    mkdir(figuresDirectory);
+end
+
+exportgraphics(figureHandle, ...
+    fullfile(figuresDirectory, 'Figure_3.png'), ...
+    'Resolution', 300);
 save('Figure_3_results.mat', ...
     'userLoads', 'powerMilliwatts', 'apertureAreas', ...
     'minimumRatePower', 'sumRateAperture', 'numRealizations');
