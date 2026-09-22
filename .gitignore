@@ -1,0 +1,28 @@
+# MATLAB automatic backup files
+*.asv
+*.autosave
+*.m~
+
+# MATLAB generated and compiled files
+*.mex*
+*.slxc
+slprj/
+sccprj/
+codegen/
+
+# MATLAB project and cache files
+*.prj
+*.log
+*.tmp
+
+# Parallel Computing Toolbox job files
+Job*/
+
+# Generated numerical results
+MATLAB Code/Figure_2_results.mat
+MATLAB Code/Figure_3_results.mat
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
