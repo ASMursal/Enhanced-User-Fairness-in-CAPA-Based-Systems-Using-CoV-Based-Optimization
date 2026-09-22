@@ -42,17 +42,16 @@ The Green's function, channel-correlation construction, and Gauss-Legendre quadr
 
 ## Requirements
 
-- MATLAB R2020b or later is recommended.
-- Parallel Computing Toolbox is recommended because `Fig2.m` and `Fig3.m` use `parfor` for the Monte Carlo simulations.
+- MATLAB R2023b or later is recommended. The code was tested using MATLAB R2023b.
+- Parallel Computing Toolbox is required to run `Fig2.m` and `Fig3.m` unchanged because they use `parfor`.
 
 No external optimization package or precomputed data file is required.
 
 ## How to Run
 
 1. Clone or download this repository.
-2. Place all six `.m` files in the same directory.
-3. Open MATLAB and set the repository directory as the current folder.
-4. Run the desired script:
+2. Open MATLAB and set the repository root as the current folder.
+3. Enter the MATLAB code directory:
 
 ```matlab
 cd('MATLAB Code')
