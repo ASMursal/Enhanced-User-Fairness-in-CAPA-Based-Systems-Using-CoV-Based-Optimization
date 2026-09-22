@@ -101,6 +101,21 @@ The PNG figures are exported at 300 dpi. The MAT files contain the averaged nume
 - The power sweep uses the default 0.25 m² aperture.
 - The aperture sweep uses the default 100 mW transmit power.
 
+## Generated Figures
+
+The following figures were generated using the supplied MATLAB scripts and
+the default simulation parameters. Because the simulations use independently
+generated random user locations without a fixed random seed, numerical values
+may vary slightly between runs.
+
+### Figure 2: Performance Versus Number of Users
+
+![Figure 2: Minimum user rate and sum rate versus number of users](figures/Figure_2.png)
+
+### Figure 3: Performance Versus Transmit Power and Aperture Size
+
+![Figure 3: Minimum user rate versus transmit power and sum rate versus aperture size](figures/Figure_3.png)
+
 ## Reproducibility and Runtime
 
 - Each execution generates independent random user locations; no fixed random seed is imposed.
