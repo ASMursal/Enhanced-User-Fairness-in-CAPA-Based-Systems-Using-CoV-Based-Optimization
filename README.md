@@ -55,9 +55,10 @@ No external optimization package or precomputed data file is required.
 4. Run the desired script:
 
 ```matlab
-Main   % Single-realization demonstration
-Fig2   % Reproduce Fig. 2
-Fig3   % Reproduce Fig. 3
+cd('MATLAB Code')
+Main
+Fig2
+Fig3
 ```
 
 The figure scripts automatically save:
