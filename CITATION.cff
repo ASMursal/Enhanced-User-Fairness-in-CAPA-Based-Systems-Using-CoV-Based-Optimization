@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software in your research, please cite the associated
+  publication.
+title: Enhanced User-Fairness in CAPA-Based Systems Using CoV-Based Optimization
+type: software
+
+authors:
+  - family-names: Mursal
+    given-names: Ali
+  - family-names: Nasir
+    given-names: Ali A.
+  - family-names: Al-Ghadhban
+    given-names: Samir
+  - family-names: Al-Ahmadi
+    given-names: Saad
+  - family-names: Al-Basit
+    given-names: Suhaib M.
+  - family-names: Algarni
+    given-names: Abdullah
+
+
+
+keywords:
+  - continuous aperture array
+  - CAPA
+  - user fairness
+  - beamforming
+  - geometric mean rate
+  - soft minimum rate
+  - calculus of variations
+  - wireless communications
+  - MATLAB
+
+identifiers:
+  - type: doi
+    value: 10.1109/LCOMM.2025.3621183
+    description: Associated journal article
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Mursal
+      given-names: Ali
+    - family-names: Nasir
+      given-names: Ali A.
+    - family-names: Al-Ghadhban
+      given-names: Samir
+    - family-names: Al-Ahmadi
+      given-names: Saad
+    - family-names: Al-Basit
+      given-names: Suhaib M.
+    - family-names: Algarni
+      given-names: Abdullah
+  title: Enhanced User-Fairness in CAPA-Based Systems Using CoV-Based Optimization
+  journal: IEEE Communications Letters
+  year: 2025
+  volume: 29
+  issue: 12
+  start: 2964
+  end: 2968
+  doi: 10.1109/LCOMM.2025.3621183
