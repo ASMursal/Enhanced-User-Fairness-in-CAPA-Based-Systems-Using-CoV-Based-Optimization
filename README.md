@@ -115,6 +115,21 @@ numRealizations = 5;
 
 - Exact averaged values may still vary slightly across MATLAB releases and parallel-pool configurations because of floating-point numerical differences.
 
+## Third-Party Code
+
+This repository includes the `lgwt` routine for computing Legendre-Gauss
+quadrature nodes and weights. The routine was originally developed by
+[Greg von Winckel](https://www.mathworks.com/matlabcentral/fileexchange/4540-legendre-gauss-quadrature-weights-and-nodes)
+and published on MATLAB Central File Exchange.
+
+The original submission is available at:
+
+- [Legendre-Gauss Quadrature Weights and Nodes — MATLAB Central File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/4540-legendre-gauss-quadrature-weights-and-nodes)
+
+The `lgwt` routine remains subject to the terms associated with its original
+submission. All other original code in this repository is distributed under
+the license provided in the `LICENSE` file.
+
 ## Citation
 
 If you use this code in your research, please cite:
