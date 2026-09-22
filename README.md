@@ -103,10 +103,10 @@ The PNG figures are exported at 300 dpi. The MAT files contain the averaged nume
 
 ## Reproducibility and Runtime
 
-- Each execution generates independent random user locations.
-- Reported results are averaged over 500 Monte Carlo realizations.
-- Numerical values may vary slightly between runs, while the overall performance trends should remain consistent.
-- The same generated locations are used across SR, GMR, and SMR within each realization to ensure a fair comparison.
+- Each execution generates independent random user locations; no fixed random seed is imposed.
+- The reported results are averaged over 500 Monte Carlo realizations.
+- Numerical values may vary slightly between executions, while the overall performance trends should remain consistent.
+- Within each realization, the same generated user locations are used across the SR, GMR, and SMR methods to ensure a fair comparison.
 - For a quick functional test, temporarily reduce `numRealizations` near the beginning of each figure script, for example:
 
 ```matlab
