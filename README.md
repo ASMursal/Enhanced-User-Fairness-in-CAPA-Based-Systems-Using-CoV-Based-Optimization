@@ -74,7 +74,7 @@ The PNG figures are exported at 300 dpi. The MAT files contain the averaged nume
 | Carrier frequency | 2.4 GHz |
 | CAPA dimensions | 0.5 m × 0.5 m |
 | CAPA area | 0.25 m² |
-| Transmit power | 100 mW |
+| Transmit power | 0.1 A² |
 | Noise variance | 5.6 × 10⁻³ |
 | Gauss-Legendre quadrature order | 20 |
 | Convergence tolerance | 10⁻⁵ |
