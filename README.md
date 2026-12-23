@@ -88,17 +88,17 @@ The PNG figures are exported at 300 dpi. The MAT files contain the averaged nume
 ### Figure 2
 
 - Number of users: `U = [10, 12, 14]`
-- Transmit power: 100 mW
+- Transmit power: 0.1 A²
 - Aperture area: 0.25 m²
 - Outputs: average minimum user rate and average sum rate
 
 ### Figure 3
 
 - User loads: `U = [10, 12]`
-- Transmit-power sweep: 100 mW to 500 mW
+- Transmit-power sweep: 0.1 A² to 0.5 A²
 - Aperture-area sweep: 0.1 m² to 0.5 m²
 - The power sweep uses the default 0.25 m² aperture.
-- The aperture sweep uses the default 100 mW transmit power.
+- The aperture sweep uses the default 0.1 A² transmit power.
 
 ## Generated Figures
 
