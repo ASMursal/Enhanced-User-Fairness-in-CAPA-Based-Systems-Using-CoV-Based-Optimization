@@ -25,8 +25,8 @@ convergenceTolerance = 1e-5;
 numRealizations = 500;
 
 userLoads = [10, 12];
-powerMilliwatts = 100:100:500;
-powerValues = powerMilliwatts/1000;
+powerMilli = 100:100:500;
+powerValues = powerMilli/1000;
 apertureAreas = 0.1:0.1:0.5;
 
 methodNames = {'SMR (Proposed)', 'GMR (Proposed)', 'SR [12]'};
@@ -55,7 +55,7 @@ for loadIndex = 1:numel(userLoads)
         transmitPower = powerValues(powerIndex);
 
         fprintf(['Figure 3(a): evaluating U = %d users, ' ...
-            'P = %d mA^2...\n'], U, powerMilliwatts(powerIndex));
+            'P = %d mA^2...\n'], U, powerMilli(powerIndex));
 
         minimumRateRealizations = zeros(numRealizations, numMethods);
 
@@ -145,7 +145,7 @@ for loadIndex = 1:numel(userLoads)
     for methodIndex = 1:numMethods
         lineIndex = lineIndex + 1;
 
-        powerLines(lineIndex) = plot(axisPower, powerMilliwatts, ...
+        powerLines(lineIndex) = plot(axisPower, powerValues, ...
             minimumRatePower(:,methodIndex,loadIndex), ...
             'Color', methodColors(methodIndex,:), ...
             'LineStyle', '-', ...
@@ -159,13 +159,13 @@ for loadIndex = 1:numel(userLoads)
     end
 end
 
-xlabel(axisPower, 'Total Power (mW)', ...
+xlabel(axisPower, 'Total Power (A$^2$)', ...
     'Interpreter', 'latex', 'FontSize', fontSize);
 ylabel(axisPower, 'Minimum Rate (bit/s/Hz)', ...
     'Interpreter', 'latex', 'FontSize', fontSize);
 
-xlim(axisPower, [100, 500]);
-xticks(axisPower, powerMilliwatts);
+xlim(axisPower, [0.1, 0.5]);
+xticks(axisPower, powerValues);
 ylim(axisPower, [0, 6]);
 yticks(axisPower, 0:1:6);
 grid(axisPower, 'on');
@@ -242,7 +242,7 @@ exportgraphics(figureHandle, ...
     fullfile(figuresDirectory, 'Figure_3.png'), ...
     'Resolution', 300);
 save('Figure_3_results.mat', ...
-    'userLoads', 'powerMilliwatts', 'apertureAreas', ...
+    'userLoads', 'powerMilli', 'apertureAreas', ...
     'minimumRatePower', 'sumRateAperture', 'numRealizations');
 
 fprintf('Figure 3 saved as Figure_3.png.\n');
